@@ -1,5 +1,6 @@
 ```
 10: Odometer, engine runtime
+1D: Possibly transmission? Gear, transmission temp
 60: Ambient air temperature
 ```
 
