@@ -1,7 +1,14 @@
 ```
 10: Odometer, engine runtime
 1D: Possibly transmission? Gear, transmission temp
+1E: ?
+28: ?
+2B: ?
+30: ?
+53: ?
 60: Ambient air temperature
+B0: ?
+B5: ?
 ```
 
 Identifying ECU hardware: https://www.hondata.com/tech-ecu-identification
